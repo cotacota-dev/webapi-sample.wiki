@@ -116,4 +116,13 @@ styles: {
 export default theme;
 ```
 
+- ChakraProviderにthemeを設定
+``` javascript
+<ChakraProvider theme={theme}>
+      <BrowserRouter>
+        <Router />
+      </BrowserRouter>
+    </ChakraProvider>
+```
+
 
