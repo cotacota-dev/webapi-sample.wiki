@@ -22,10 +22,10 @@ npm i @chakra-ui/react @emotion/react@^11 @emotion/styled@^11 framer-motion@^6
 #react-router-domをインストール
 npm i react-router-dom
 ```
+- Routeの記載方法がversionで異なるので注意
+- 下記の記載は最新version
+- ①始めにpathとそれに表示するコンポーネントを記載する
 ``` javascript
-// Routeの記載方法がversionで異なるので注意
-// 下記の記載は最新version
-// ①始めにpathとそれに表示するコンポーネントを記載する
 import { Route, Routes } from "react-router-dom"
 import { Home } from "../components/pages/Home"
 
@@ -39,3 +39,21 @@ export const Router = () => {
     )
 }
 ```
+- App.tsxではBrouserRouterで囲って使用する
+``` javascript
+import React from 'react';
+import { BrowserRouter } from 'react-router-dom';
+import './App.css';
+import { Router } from './router/Router';
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Router />
+    </BrowserRouter>
+  );
+}
+
+export default App;
+```
+
