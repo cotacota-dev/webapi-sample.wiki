@@ -58,7 +58,7 @@ function App() {
 export default App;
 ```
 
-# Chakra UI
+## Chakra UI
 - Chakra UIを使用する場合はChakraProviderでコンポーネントを囲う
 ``` javascript
 import { ChakraProvider } from '@chakra-ui/react';
