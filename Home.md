@@ -17,7 +17,8 @@ cd viewer
 npm i @chakra-ui/react @emotion/react@^11 @emotion/styled@^11 framer-motion@^6
 ```
 
-# Router設定
+# プログラム内容
+## Router設定
 ```
 #react-router-domをインストール
 npm i react-router-dom
